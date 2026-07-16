@@ -1,0 +1,288 @@
+{
+  "heading": "G8_Subject and Predicate-I(MCQ)",
+  "topics": [
+    {
+      "heading": "Subject and Predicate-I(MCQ)",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Read the following sentence:",
+      "<br><b>The students in the library read their books quietly.</b><br>What is the simple subject in this sentence?"
+    ],
+    "options": [
+      { "text": "The students in the library" },
+      { "text": "Students" },
+      { "text": "Library" },
+      { "text": "Books" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "What is the simple predicate in the following sentence?",
+      "<br><b>The tall tree stood near the river.</b>"
+    ],
+    "options": [
+      { "text": "The tall tree" },
+      { "text": "Stood" },
+      { "text": "Stood near the river" },
+      { "text": "The river" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Identify the complete predicate in the sentence:",
+      "<br><b>My little sister danced gracefully on the stage during the school play.</b>"
+    ],
+    "options": [
+      { "text": "Danced gracefully on the stage during the school play" },
+      { "text": "Danced gracefully" },
+      { "text": "My little sister" },
+      { "text": "The school play" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Read the following sentence:",
+      "<br><b>The cheerful birds in the tall trees sang a beautiful song.</b><br>What is the simple predicate?"
+    ],
+    "options": [
+      { "text": "Sang" },
+      { "text": "Sang a beautiful song" },
+      { "text": "Birds" },
+      { "text": "A beautiful song" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Identify the simple subject in the following sentence:",
+      "<br><b>The large and mysterious house at the end of the street has a beautiful garden.</b>"
+    ],
+    "options": [
+      { "text": "The large and mysterious house" },
+      { "text": "House" },
+      { "text": "The street" },
+      { "text": "A beautiful garden" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Read the sentence:",
+      "<br><b>My best friend from childhood always tells funny jokes.</b><br>What is the complete subject?"
+    ],
+    "options": [
+      { "text": "My best friend from childhood" },
+      { "text": "My best friend" },
+      { "text": "Always tells funny jokes" },
+      { "text": "Funny jokes" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "What is the complete predicate in this sentence?",
+      "<br><b>The small puppy wagged its tail happily and jumped around the yard.</b>"
+    ],
+    "options": [
+      { "text": "Wagged its tail happily and jumped around the yard" },
+      { "text": "The small puppy" },
+      { "text": "Puppy" },
+      { "text": "Wagged its tail happily" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Which sentence correctly underlines the subject?"
+    ],
+    "options": [
+      { "text": "The children played outside in the park." },
+      { "text": "The children played outside in the park." },
+      { "text": "The children played outside in the park." },
+      { "text": "The children played outside in the park." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Read the following sentence:",
+      "<br><b>My neighbor's car broke down on the way to work this morning.</b><br>What is the simple predicate?"
+    ],
+    "options": [
+      { "text": "My neighbor's car" },
+      { "text": "Broke" },
+      { "text": "Broke down" },
+      { "text": "Broke down on the way to work" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Read the following sentence and identify the complete subject:",
+      "<br><b>The old, abandoned house stood silently on the hill.</b>"
+    ],
+    "options": [
+      { "text": "House" },
+      { "text": "Stood silently" },
+      { "text": "The old, abandoned house" },
+      { "text": "On the hill" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Identify the simple predicate in the sentence:",
+      "<br><b>The children laughed and played in the park.</b>"
+    ],
+    "options": [
+      { "text": "Laughed" },
+      { "text": "Played" },
+      { "text": "Laughed and played" },
+      { "text": "In the park" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "What is the complete predicate in the following sentence?",
+      "<br><b>The sun was shining brightly on the beach.</b>"
+    ],
+    "options": [
+      { "text": "The sun" },
+      { "text": "Was shining" },
+      { "text": "Was shining brightly on the beach" },
+      { "text": "On the beach" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "In the sentence, <b>The tall, green tree swayed in the wind.</b> Which is the simple subject?"
+    ],
+    "options": [
+      { "text": "Tree" },
+      { "text": "Tall, green tree" },
+      { "text": "The tall, green tree" },
+      { "text": "Swayed in the wind" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Identify the subject in the following sentence:",
+      "<br><b>The big, brown dog chased the ball.</b>"
+    ],
+    "options": [
+      { "text": "Dog" },
+      { "text": "The big, brown dog" },
+      { "text": "Chased the ball" },
+      { "text": "The ball" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Read the following sentence and pick the simple predicate:",
+      "<br><b>The cat slept soundly on the rug.</b>"
+    ],
+    "options": [
+      { "text": "Slept" },
+      { "text": "Soundly" },
+      { "text": "On the rug" },
+      { "text": "Cat" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "What is the complete subject in the sentence:",
+      "<br><b>The loud, noisy train arrived at the station.</b>"
+    ],
+    "options": [
+      { "text": "Train" },
+      { "text": "The loud, noisy train" },
+      { "text": "Arrived at the station" },
+      { "text": "The station" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "In the sentence, <b>My best friend plays the guitar.</b> Which word is the simple subject?"
+    ],
+    "options": [
+      { "text": "Friend" },
+      { "text": "Best friend" },
+      { "text": "My best friend" },
+      { "text": "Plays the guitar" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Read the following sentence and identify the complete predicate:",
+      "<br><b>The stars twinkled brightly in the night sky.</b>"
+    ],
+    "options": [
+      { "text": "The stars" },
+      { "text": "Twinkled" },
+      { "text": "Twinkled brightly in the night sky" },
+      { "text": "In the night sky" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Identify the predicate in the following sentence:",
+      "<br><b>The girl with the red hat jumped over the puddle.</b>"
+    ],
+    "options": [
+      { "text": "The girl with the red hat" },
+      { "text": "Jumped" },
+      { "text": "Jumped over the puddle" },
+      { "text": "Red hat" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Read the following sentence and pick the complete subject:",
+      "<br><b>The golden retriever barked loudly at the mailman.</b>"
+    ],
+    "options": [
+      { "text": "Barked loudly" },
+      { "text": "The golden retriever" },
+      { "text": "Loudly at the mailman" },
+      { "text": "At the mailman" }
+    ],
+    "answer": 1
+  }
+]
+
+    }
+  ]
+}
